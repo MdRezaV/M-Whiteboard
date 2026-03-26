@@ -65,7 +65,6 @@ A simple yet powerful whiteboard application designed for digital pen input. Bui
 ## Getting Started
 
 ### Prerequisites
-- Windows operating system
 - [.NET Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet) (version 6.0 or later)
 
 ### Running the Application
