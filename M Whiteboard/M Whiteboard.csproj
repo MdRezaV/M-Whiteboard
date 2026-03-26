@@ -1,0 +1,98 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net7.0-windows</TargetFramework>
+    <RootNamespace>M_Whiteboard</RootNamespace>
+    <Nullable>enable</Nullable>
+    <UseWPF>true</UseWPF>
+    <ApplicationIcon>img\drawing.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="img\bg.black.png" />
+    <None Remove="img\bg.white.png" />
+    <None Remove="img\drawing.ico" />
+    <None Remove="img\eraser.png" />
+    <None Remove="img\highlight\0.png" />
+    <None Remove="img\highlight\1.png" />
+    <None Remove="img\highlight\10.png" />
+    <None Remove="img\highlight\11.png" />
+    <None Remove="img\highlight\12.png" />
+    <None Remove="img\highlight\13.png" />
+    <None Remove="img\highlight\14.png" />
+    <None Remove="img\highlight\2.png" />
+    <None Remove="img\highlight\3.png" />
+    <None Remove="img\highlight\4.png" />
+    <None Remove="img\highlight\5.png" />
+    <None Remove="img\highlight\6.png" />
+    <None Remove="img\highlight\7.png" />
+    <None Remove="img\highlight\8.png" />
+    <None Remove="img\highlight\9.png" />
+    <None Remove="img\pen\0.png" />
+    <None Remove="img\pen\1.png" />
+    <None Remove="img\pen\10.png" />
+    <None Remove="img\pen\11.png" />
+    <None Remove="img\pen\12.png" />
+    <None Remove="img\pen\13.png" />
+    <None Remove="img\pen\14.png" />
+    <None Remove="img\pen\2.png" />
+    <None Remove="img\pen\3.png" />
+    <None Remove="img\pen\4.png" />
+    <None Remove="img\pen\5.png" />
+    <None Remove="img\pen\6.png" />
+    <None Remove="img\pen\7.png" />
+    <None Remove="img\pen\8.png" />
+    <None Remove="img\pen\9.png" />
+    <None Remove="img\scalable.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="img\drawing.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="itext" Version="8.0.2" />
+    <PackageReference Include="itext.bouncy-castle-adapter" Version="8.0.2" />
+    <PackageReference Include="System.Drawing.Common" Version="8.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="img\bg.black.png" />
+    <Resource Include="img\bg.white.png" />
+    <Resource Include="img\drawing.ico" />
+    <Resource Include="img\eraser.png" />
+    <Resource Include="img\highlight\0.png" />
+    <Resource Include="img\highlight\1.png" />
+    <Resource Include="img\highlight\10.png" />
+    <Resource Include="img\highlight\11.png" />
+    <Resource Include="img\highlight\12.png" />
+    <Resource Include="img\highlight\13.png" />
+    <Resource Include="img\highlight\14.png" />
+    <Resource Include="img\highlight\2.png" />
+    <Resource Include="img\highlight\3.png" />
+    <Resource Include="img\highlight\4.png" />
+    <Resource Include="img\highlight\5.png" />
+    <Resource Include="img\highlight\6.png" />
+    <Resource Include="img\highlight\7.png" />
+    <Resource Include="img\highlight\8.png" />
+    <Resource Include="img\highlight\9.png" />
+    <Resource Include="img\pen\0.png" />
+    <Resource Include="img\pen\1.png" />
+    <Resource Include="img\pen\10.png" />
+    <Resource Include="img\pen\11.png" />
+    <Resource Include="img\pen\12.png" />
+    <Resource Include="img\pen\13.png" />
+    <Resource Include="img\pen\14.png" />
+    <Resource Include="img\pen\2.png" />
+    <Resource Include="img\pen\3.png" />
+    <Resource Include="img\pen\4.png" />
+    <Resource Include="img\pen\5.png" />
+    <Resource Include="img\pen\6.png" />
+    <Resource Include="img\pen\7.png" />
+    <Resource Include="img\pen\8.png" />
+    <Resource Include="img\pen\9.png" />
+    <Resource Include="img\scalable.png" />
+  </ItemGroup>
+
+</Project>
